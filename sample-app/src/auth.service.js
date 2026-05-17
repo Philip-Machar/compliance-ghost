@@ -14,7 +14,7 @@ export async function registerUser(req, res) {
     name,
   });
 
-  // Welcome email — fine, processor agreement is in place for the mailer.
+  // Welcome email — fine, processor agreement is in place for the mailer
   await sendWelcomeEmail(user.email, user.name);
 
   // !!! GDPR Article 7 & 28 violation !!!
